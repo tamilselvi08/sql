@@ -1,0 +1,15 @@
+CREATE TABLE STUDENT (
+    ID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Age INT,
+    Marks INT
+);
+
+INSERT INTO STUDENT VALUES
+(1, 'Arun', 21, 85),
+(2, 'Priya', 22, 90),
+(3, 'Kumar', 20, 75),
+(4, 'Divya', 21, 95),
+(5, 'Rahul', 23, 65);
+
+SELECT Name, Marks FROM STUDENT;
