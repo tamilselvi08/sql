@@ -1,0 +1,17 @@
+CREATE TABLE EXAM (
+    Student_ID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Age INT,
+    Marks INT
+);
+
+INSERT INTO EXAM VALUES
+(1, 'Arun', 21, 85),
+(2, 'Priya', 22, 90),
+(3, 'Kumar', 20, 75),
+(4, 'Divya', 19, 95),
+(5, 'Rahul', 23, 65);
+
+SELECT *
+FROM EXAM
+WHERE Marks > 80 AND Age < 22;
