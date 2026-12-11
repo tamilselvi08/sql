@@ -1,0 +1,15 @@
+CREATE TABLE EMPLOYEE (
+    Emp_ID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Department VARCHAR(30),
+    Salary INT
+);
+
+INSERT INTO EMPLOYEE VALUES
+(101, 'Ravi', 'IT', 35000),
+(102, 'Meena', 'HR', 30000),
+(103, 'Ajay', 'IT', 40000),
+(104, 'Sneha', 'Sales', 25000),
+(105, 'Vijay', 'HR', 45000);
+
+SELECT AVG(Salary) FROM EMPLOYEE;
