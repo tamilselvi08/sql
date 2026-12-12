@@ -1,0 +1,18 @@
+CREATE TABLE EMPLOYEE (
+    Emp_ID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Department VARCHAR(30),
+    Salary INT
+);
+
+INSERT INTO EMPLOYEE VALUES
+(101, 'Arun', 'IT', 35000),
+(102, 'Priya', 'HR', 30000),
+(103, 'Kumar', 'IT', 40000),
+(104, 'Divya', 'HR', 25000),
+(105, 'Rahul', 'Sales', 45000),
+(106, 'Sneha', 'IT', 30000);
+
+SELECT Department, SUM(Salary) AS Total_Salary
+FROM EMPLOYEE
+GROUP BY Department;
